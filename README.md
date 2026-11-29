@@ -60,6 +60,6 @@ Unmatched private hooks are skipped without blocking game launch. The launcher e
 
 ## Known limitations
 
-- Very rare lingering vibration has been reported; the cause remains unresolved.
+- Very rare lingering vibration has been noticed; the cause remains unresolved.
 - No HDR calibration fix is included.
 - Ad-hoc signed, not notarized; macOS may block downloaded copies on first opening.
