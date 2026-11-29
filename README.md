@@ -20,8 +20,8 @@ No installation scripts or developer tools are required.
 ## Compatibility
 
 - Apple silicon: M1 or newer.
-- Tested game version: **1.1.3**. Other builds are allowed; there is no version or executable-hash lock.
-- Build target: **macOS 13.3+**, matching the game’s minimum. Older macOS versions have not been runtime-tested.
+- Tested game version: **1.1.3**.
+- Build target: **macOS 13.3+**, matching the game’s minimum.
 - Rumble tested with an Xbox Series controller over Bluetooth.
 
 ## Settings
