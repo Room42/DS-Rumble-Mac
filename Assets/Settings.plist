@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Rumble multiplier, applied alongside the game's vibration setting.
+         0.0 disables rumble; 0.5 is half the current strength; 1.0 preserves
+         the launcher's default response. Up to 2.0 boosts weaker effects.
+         Output is always limited to the controller's maximum intensity.
+         Missing or invalid values fall back to 1.0. Restart the game to apply. -->
+    <key>RumbleStrength</key>
+    <real>1.0</real>
+
+    <!-- Skip startup logos straight to the menu after an existing save is verified.
+         Set to <false/> to keep the original startup sequence. -->
+    <key>SkipIntros</key>
+    <true/>
+
+    <!-- Prevent idle display dimming while the game runs.
+         Set to <false/> to use macOS's normal idle display behavior. -->
+    <key>KeepDisplayAwake</key>
+    <true/>
+    <!-- Experimental options are disabled by default. -->
+    <key>Experimental</key>
+    <dict>
+        <!-- If game-specific rumble checks fail, try applying the patch to all
+             matching Core Haptics calls made by the game. This may change
+             unintended effects or produce incorrect vibration. Save protection
+             remains enabled. On verified builds the normal targeted patch is used. -->
+        <key>ForceGenericRumble</key>
+        <false/>
+    </dict>
+</dict>
+</plist>
