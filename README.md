@@ -1,6 +1,6 @@
 # Death Stranding Rumble
-
-Unofficial runtime fixes for **Death Stranding Director’s Cut on macOS**.
+Fixes for **Death Stranding Director’s Cut on macOS**.
+This is an unofficial project, unaffiliated with the game’s developers or publisher
 
 ## Features
 
